@@ -1,1 +1,1 @@
-![Modelo Conceptual](https://github.com/cdrodriguez7/Proyecto-Integrado-1.2/blob/main/Modelos/modelo%20conceptual.jpg)[Modelo conceptual](https://github.com/cdrodriguez7/Proyecto-Integrado-1.2/blob/main/Modelos/modelo%20conceptual.jpg)
+![Modelo Conceptual](https://github.com/cdrodriguez7/Proyecto-Integrado-1.2/blob/main/Base%20de%20Datos/Modelos/Modelo%20Conceptual.png)[Modelo conceptual](https://github.com/cdrodriguez7/Proyecto-Integrado-1.2/blob/main/Base%20de%20Datos/Modelos/Modelo%20Conceptual.png)
